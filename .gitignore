@@ -1,0 +1,78 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Data
+**/data/
+**/status/
+**/evaluation/
+**/metrics/
+**/checkpoints/*.tar
+# Output
+output/
+
+# Logs
+**/logs/
+**/*.log
+
+# Docker
+docker-compose.override.yml
+
+# OS
+**/.DS_Store
+**/.AppleDouble
+**/.LSOverride
+Thumbs.db
+
+# IDE
+**/.idea/
+**/.vscode/
+*.swp
+*.swo
+*~
+
+# Virtual Environment
+**/.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Environment files
+**/.envrc
+
+# Test
+test/__pycache__/
+
+# Model
+*.pth
+*.pt
+*.ckpt
+
+# Temporary files
+*.tmp
+*.temp
+
+# Build files
+build/
+dist/
+*.egg-info/
+
+# Documentation
+/docs/build/

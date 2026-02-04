@@ -1,0 +1,26 @@
+{
+    "generator_losses": [
+        2.298959803581238,
+        2.174372363090515
+    ],
+    "discriminator_losses": [
+        0.2157488465309143,
+        0.35362944304943084
+    ],
+    "l1_losses": [
+        0.5107417702674866,
+        0.5063032984733582
+    ],
+    "generator_learning_rates": [
+        1e-05,
+        1e-05
+    ],
+    "discriminator_learning_rates": [
+        1e-05,
+        1e-05
+    ],
+    "epochs": [
+        1,
+        2
+    ]
+}
